@@ -1,2 +1,2 @@
 # Jira-work
-This repository will display all the work  I have done on the Jira like creating Dashboards Gadgets, Jira Analytics Dashboard and Jira automations
+This repository will display all the work  I have done on the Jira like creating Dashboards Gadgets, Jira Analytics Dashboard and Jira automations. It has all the snapshot of the work I have completed.
